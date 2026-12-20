@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hello world, I'm BrianKingMM37 🌙
 
-<!--
-**BrianKingMM37/BrianKingMM37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer. Just building things.
 
-Here are some ideas to get you started:
+> Hello! I'm an Android developer who enjoys running. Coding in TypeScript & Next.js. 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Toolbox
+
+- TypeScript & Node.js
+- SQL & PostgreSQL
+- Python & SQL
+- TypeScript & React
+- HTML & CSS
+
+### Interests
+
+- clean code
+- testing
+
+### These days
+
+- 📚 Learning SQL and Kotlin
+- 🔨 Building a browser extension
+
+### Languages
+
+- Conversational Arabic
+
+### When I'm not coding
+
+- Never far from digital art
+- Will happily debate editor themes
+
+### About me
+
+- 💬 Ask me about CSS
+- 📍 Based in San Diego
+- 🌱 Learning Estonian and Hindi
+- 🔭 Currently building my dotfiles
